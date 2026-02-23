@@ -1,0 +1,5 @@
+{
+  "name": "orchestrator",
+  "description": "Orchestrate complex multi-step tasks by decomposing them and delegating to appropriate agents",
+  "version": "1.0.0"
+}
