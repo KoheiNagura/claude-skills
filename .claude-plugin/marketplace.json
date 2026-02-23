@@ -1,0 +1,12 @@
+{
+  "name": "claude-skills",
+  "owner": {
+    "name": "nagura"
+  },
+  "metadata": {
+    "description": "Personal skill collection for Claude Code",
+    "version": "0.1.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": []
+}
