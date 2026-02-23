@@ -5,8 +5,13 @@
   },
   "metadata": {
     "description": "Personal skill collection for Claude Code",
-    "version": "0.1.0",
-    "pluginRoot": "./plugins"
+    "version": "0.1.0"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "commit-guidelines",
+      "source": "./plugins/commit-guidelines",
+      "description": "Guidelines for writing meaningful commit messages and splitting changes into logical units"
+    }
+  ]
 }

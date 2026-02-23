@@ -1,0 +1,5 @@
+{
+  "name": "commit-guidelines",
+  "description": "Guidelines for writing meaningful commit messages and splitting changes into logical units",
+  "version": "1.0.0"
+}
